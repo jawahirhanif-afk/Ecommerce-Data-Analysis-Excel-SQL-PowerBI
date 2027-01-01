@@ -78,6 +78,16 @@ Developed a three-page interactive dashboard:
 
 ## Project Deliverables
 - Cleaned dataset (Excel)
+- ## Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](Executive_Overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](Sales_Analysis.png)
+
+### 3. Product & Customer Insights
+![Product & Customer Insights](Product_Customer_Insights.png)
 - Excel analysis workbook
 - SQL queries
 - Interactive Power BI dashboard
